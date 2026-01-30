@@ -1,0 +1,389 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="x-apple-disable-message-reformatting">
+  <title>JHnews</title>
+  <style>
+    /* Reset básico para e-mail */
+    html, body { margin:0 !important; padding:0 !important; height:100% !important; width:100% !important; }
+    table, td { border-collapse:collapse !important; mso-table-lspace:0pt; mso-table-rspace:0pt; }
+    img { border:0; outline:none; text-decoration:none; -ms-interpolation-mode:bicubic; display:block; }
+    a { text-decoration:none; }
+    p { margin:0; }
+    .preheader { display:none !important; visibility:hidden; opacity:0; color:transparent; height:0; width:0; overflow:hidden; mso-hide:all; }
+
+    /* Container */
+    .bg { background:#f3f5f9; }
+    .wrap { width:100%; }
+    .container { width:640px; max-width:640px; margin:0 auto; }
+
+    /* Tipografia */
+    .font { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Arial, Helvetica, sans-serif; }
+    .h1 { font-size:28px; line-height:1.25; font-weight:700; color:#0b1220; }
+    .h2 { font-size:18px; line-height:1.35; font-weight:700; color:#0b1220; }
+    .p  { font-size:15px; line-height:1.55; color:#2b3445; }
+    .meta { font-size:12px; line-height:1.4; color:#6b7485; }
+
+    /* Luxo discreto */
+    .brand { background:#082043; }
+    .gold { color:#c9a227; }
+    .line { height:1px; background:#e6e9f0; font-size:0; line-height:0; }
+
+    /* Blocos */
+    .pad-24 { padding:24px; }
+    .pad-20 { padding:20px; }
+    .pad-16 { padding:16px; }
+    .card {
+      background:#ffffff;
+      border:1px solid #e7ebf3;
+      border-radius:18px;
+      overflow:hidden;
+    }
+    .shadow {
+      box-shadow: 0 10px 30px rgba(9,18,38,0.08);
+    }
+    .pill {
+      display:inline-block;
+      font-size:12px;
+      line-height:1;
+      padding:8px 10px;
+      border-radius:999px;
+      background:#eef2fb;
+      color:#082043;
+      font-weight:700;
+      letter-spacing:0.2px;
+    }
+
+    /* Botão bulletproof */
+    .btn {
+      display:inline-block;
+      background:#082043;
+      color:#ffffff;
+      font-weight:700;
+      font-size:14px;
+      padding:12px 16px;
+      border-radius:12px;
+      border:1px solid rgba(255,255,255,0.12);
+    }
+    .btn-light {
+      display:inline-block;
+      background:#ffffff;
+      color:#082043;
+      font-weight:700;
+      font-size:14px;
+      padding:12px 16px;
+      border-radius:12px;
+      border:1px solid #dfe6f5;
+    }
+
+    /* Responsivo */
+    @media screen and (max-width:680px){
+      .container { width:100% !important; }
+      .pad-24 { padding:18px !important; }
+      .pad-20 { padding:16px !important; }
+      .stack { display:block !important; width:100% !important; }
+      .stack-pad { padding-top:14px !important; }
+      .h1 { font-size:24px !important; }
+    }
+  </style>
+</head>
+
+<body class="bg">
+  <span class="preheader">JHnews, insights da semana com sofisticação e clareza.</span>
+
+  <table role="presentation" class="wrap bg" width="100%">
+    <tr>
+      <td align="center" style="padding:18px 10px;">
+
+        <table role="presentation" class="container" width="640">
+
+          <!-- Top link -->
+          <tr>
+            <td class="font meta" align="center" style="padding:6px 0 14px 0;">
+              <a href="%%view_email_url%%" style="color:#6b7485; text-decoration:underline;">Ver no navegador</a>
+            </td>
+          </tr>
+
+          <!-- Header com logo grande e central -->
+          <tr>
+            <td class="brand" style="border-radius:22px 22px 0 0;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td align="center" style="padding:26px 24px 18px 24px;">
+                    <!-- Logo branca com fundo transparente -->
+                    <img src="logojh.png" width="220" alt="JH Consultoria" style="max-width:220px; width:220px; height:auto;">
+                    <div class="font meta" style="padding-top:10px; color:rgba(255,255,255,0.78); letter-spacing:0.2px;">
+                      <span class="gold" style="font-weight:800;">JHnews</span> · Panorama executivo da semana
+                    </div>
+                  </td>
+                </tr>
+
+                <!-- “filete” dourado fino pra dar luxo -->
+                <tr>
+                  <td style="padding:0 24px 22px 24px;">
+                    <table role="presentation" width="100%">
+                      <tr>
+                        <td style="height:1px; background:rgba(201,162,39,0.45); font-size:0; line-height:0;">&nbsp;</td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+
+              </table>
+            </td>
+          </tr>
+
+          <!-- Hero (troca foto e texto sem quebrar) -->
+          <tr>
+            <td style="background:#ffffff; border-left:1px solid #e7ebf3; border-right:1px solid #e7ebf3;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td style="padding:0;">
+                    <!-- Troque a imagem aqui -->
+                    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=1400&q=80"
+                         width="640"
+                         alt="Imagem de capa"
+                         style="width:100%; max-width:640px; height:auto;">
+                  </td>
+                </tr>
+                <tr>
+                  <td class="pad-24 font">
+                    <div class="pill">Edição 26/01</div>
+                    <div style="height:12px;"></div>
+                    <div class="h1">Bilhões em movimento: consumo, energia, apostas e o novo risco da economia</div>
+                    <div style="height:10px;"></div>
+                    <p class="p">
+                      Comece a semana com foco. Aqui vai um recorte claro, enxuto e com peso executivo, para você decidir o que priorizar.
+                    </p>
+                    <div style="height:16px;"></div>
+                    <a class="btn" href="https://jhconsultoriacomercial.com.br/" target="_blank" rel="noreferrer">Acessar o site</a>
+                    <span style="display:inline-block; width:10px;"></span>
+                    <a class="btn-light" href="https://wa.me/5581998378688" target="_blank" rel="noreferrer">Falar no WhatsApp</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Citação premium -->
+          <tr>
+            <td style="background:#ffffff; border-left:1px solid #e7ebf3; border-right:1px solid #e7ebf3;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td class="pad-24">
+                    <table role="presentation" width="100%" class="card" style="border-radius:18px;">
+                      <tr>
+                        <td class="pad-20 font" align="center" style="background:#fbfcff;">
+                          <p class="p" style="font-size:16px; color:#0b1220; font-weight:700;">
+                            “Excelência não é um ato, é um hábito.”
+                          </p>
+                          <div style="height:8px;"></div>
+                          <p class="meta" style="font-weight:700;">Aristóteles</p>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Título de seção -->
+          <tr>
+            <td style="background:#ffffff; border-left:1px solid #e7ebf3; border-right:1px solid #e7ebf3;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td class="pad-24 font">
+                    <div class="h2" style="color:#082043;">Notícias da semana</div>
+                    <div style="height:10px;"></div>
+                    <div class="line"></div>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Grid 2 colunas (vira 1 no mobile) -->
+          <tr>
+            <td style="background:#ffffff; border-left:1px solid #e7ebf3; border-right:1px solid #e7ebf3;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td class="pad-24">
+
+                    <!-- Linha 1 -->
+                    <table role="presentation" width="100%">
+                      <tr>
+
+                        <!-- Card A -->
+                        <td class="stack" width="50%" valign="top" style="padding-right:10px;">
+                          <table role="presentation" width="100%" class="card shadow">
+                            <tr>
+                              <td>
+                                <img src="https://images.unsplash.com/photo-1520607162513-77705c0f0d4a?auto=format&fit=crop&w=1200&q=80"
+                                     width="300" alt="Imagem da notícia"
+                                     style="width:100%; height:auto;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class="pad-16 font">
+                                <div class="meta" style="font-weight:800; color:#082043;">Economia</div>
+                                <div style="height:8px;"></div>
+                                <div class="h2">Petrobras reduz preço da gasolina para distribuidoras</div>
+                                <div style="height:8px;"></div>
+                                <p class="p">Resumo curto aqui. Troque este texto e o card cresce, sem bagunçar o resto.</p>
+                                <div style="height:14px;"></div>
+                                <a class="btn" href="https://www.infomoney.com.br/" target="_blank" rel="noreferrer">Saiba mais</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <!-- Card B -->
+                        <td class="stack stack-pad" width="50%" valign="top" style="padding-left:10px;">
+                          <table role="presentation" width="100%" class="card shadow">
+                            <tr>
+                              <td>
+                                <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=1200&q=80"
+                                     width="300" alt="Imagem da notícia"
+                                     style="width:100%; height:auto;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class="pad-16 font">
+                                <div class="meta" style="font-weight:800; color:#082043;">Negócios</div>
+                                <div style="height:8px;"></div>
+                                <div class="h2">O Prime quer virar o mercado do bairro</div>
+                                <div style="height:8px;"></div>
+                                <p class="p">Resumo curto aqui. Se ficar maior, o bloco se adapta e mantém o alinhamento.</p>
+                                <div style="height:14px;"></div>
+                                <a class="btn" href="https://thenews.waffle.com.br/" target="_blank" rel="noreferrer">Saiba mais</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+
+                    <div style="height:18px;"></div>
+
+                    <!-- Linha 2 -->
+                    <table role="presentation" width="100%">
+                      <tr>
+
+                        <!-- Card C -->
+                        <td class="stack" width="50%" valign="top" style="padding-right:10px;">
+                          <table role="presentation" width="100%" class="card shadow">
+                            <tr>
+                              <td>
+                                <img src="https://images.unsplash.com/photo-1621504450181-5d356f61d307?auto=format&fit=crop&w=1200&q=80"
+                                     width="300" alt="Imagem da notícia"
+                                     style="width:100%; height:auto;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class="pad-16 font">
+                                <div class="meta" style="font-weight:800; color:#082043;">Brasil</div>
+                                <div style="height:8px;"></div>
+                                <div class="h2">Das apostas ao “grande negócio”, e o risco junto</div>
+                                <div style="height:8px;"></div>
+                                <p class="p">Mais um resumo, com leitura rápida. O botão sempre fica no final do card.</p>
+                                <div style="height:14px;"></div>
+                                <a class="btn" href="https://thenews.waffle.com.br/" target="_blank" rel="noreferrer">Saiba mais</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+
+                        <!-- Card D -->
+                        <td class="stack stack-pad" width="50%" valign="top" style="padding-left:10px;">
+                          <table role="presentation" width="100%" class="card shadow">
+                            <tr>
+                              <td>
+                                <img src="https://images.unsplash.com/photo-1640340434855-6084b1f4901c?auto=format&fit=crop&w=1200&q=80"
+                                     width="300" alt="Imagem da notícia"
+                                     style="width:100%; height:auto;">
+                              </td>
+                            </tr>
+                            <tr>
+                              <td class="pad-16 font">
+                                <div class="meta" style="font-weight:800; color:#082043;">Tecnologia</div>
+                                <div style="height:8px;"></div>
+                                <div class="h2">Explosão de roubos de criptomoedas</div>
+                                <div style="height:8px;"></div>
+                                <p class="p">Texto maior ou menor, o layout mantém espaçamento e respiro, sem “quebrar”.</p>
+                                <div style="height:14px;"></div>
+                                <a class="btn" href="https://www.bbc.com/portuguese" target="_blank" rel="noreferrer">Saiba mais</a>
+                              </td>
+                            </tr>
+                          </table>
+                        </td>
+
+                      </tr>
+                    </table>
+
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- CTA Luxo -->
+          <tr>
+            <td style="background:#ffffff; border-left:1px solid #e7ebf3; border-right:1px solid #e7ebf3;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td class="pad-24">
+                    <table role="presentation" width="100%" class="card" style="border-radius:18px; background:#082043; border:1px solid rgba(201,162,39,0.35);">
+                      <tr>
+                        <td class="pad-20 font">
+                          <div class="h2" style="color:#ffffff; margin:0;">Desbloqueie o potencial do seu negócio</div>
+                          <div style="height:10px;"></div>
+                          <p class="p" style="color:rgba(255,255,255,0.85);">
+                            Estratégia com clareza, execução com método. Um café pode ser o começo de um ciclo de crescimento bem conduzido.
+                          </p>
+                          <div style="height:16px;"></div>
+                          <a class="btn-light" href="https://wa.me/5581998378688" target="_blank" rel="noreferrer" style="background:#ffffff; color:#082043; border:1px solid rgba(201,162,39,0.55);">
+                            Vamos transformar ideias em ações
+                          </a>
+                        </td>
+                      </tr>
+                    </table>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+          <!-- Footer -->
+          <tr>
+            <td style="border-radius:0 0 22px 22px; background:#ffffff; border:1px solid #e7ebf3; border-top:0;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td class="pad-24 font" align="center">
+                    <p class="meta" style="max-width:520px;">
+                      JH Consultoria · Av. República do Líbano, 256 · Rio Mar Trade Center 4, sala 1505 · Pina · Recife, PE
+                    </p>
+                    <div style="height:10px;"></div>
+                    <p class="meta">
+                      <a href="%%update_profile%%" style="color:#6b7485; text-decoration:underline;">Atualizar preferências</a>
+                      <span style="color:#c9a227;"> · </span>
+                      <a href="%%unsubscribe%%" style="color:#6b7485; text-decoration:underline;">Descadastrar</a>
+                    </p>
+                    <div style="height:14px;"></div>
+                    <p class="meta" style="color:#9aa3b2;">© JH Consultoria</p>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+
+        </table>
+
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
